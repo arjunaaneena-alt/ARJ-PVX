@@ -1,11 +1,9 @@
+
 {
   "functions": {
     "api/news.ts": {
       "maxDuration": 30,
-      "includeFiles": [
-        "data/news-cache.json",
-        "public/data/news-snapshot.json"
-      ]
+      "includeFiles": "data/news-cache.json,public/data/news-snapshot.json"
     }
   },
   "crons": [
@@ -34,3 +32,4 @@
     }
   ]
 }
+
